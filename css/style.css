@@ -450,6 +450,26 @@ summary:focus-visible {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.journal-entry {
+  border-top: 3px solid var(--accent);
+}
+
+.journal-entry h3 {
+  color: var(--accent);
+}
+
+.journal-entry .journal-meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.journal-entry hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 8px 0 12px;
+}
+
 .skills-extra {
   margin-top: 24px;
 }
